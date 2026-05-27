@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>YouTube Player</title>
+</head>
+<body>
+    <h1>Watch Videos</h1>
+    <button onclick="openPopup('dQw4w9WgXcQ')">Click to Watch (Rickroll)</button>
+    <button onclick="openPopup('XbGs_qK2PQA')">Click to Watch (Eminem - Rap God)</button>
+    
+    <div id="popup" style="display:none; position:fixed; top:50%; left:50%; transform:translate(-50%, -50%); background:white; padding:20px; border:2px solid black; z-index:1000;">
+        <button onclick="closePopup()">Close</button>
+        <iframe width="560" height="315" id="videoFrame" src="" frameborder="0" allowfullscreen></iframe>
+    </div>
+
+    <script>
+        function openPopup(videoID) {
+            document.getElementById('videoFrame').src = 'https://www.youtube.com/embed/' + videoID;
+            document.getElementById('popup').style.display = 'block';
+        }
+        function closePopup() {
+            document.getElementById('popup').style.display = 'none';
+        }
+    </script>
+</body>
+</html>
